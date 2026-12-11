@@ -1,0 +1,18 @@
+{
+  "state": "scoped_checks_pass",
+  "all_480_run_selections": true,
+  "all_15_conditions_hash_checked_in_browser": true,
+  "touching_point_and_disjoint_empty_sets": true,
+  "invalid_probability_sum_error": true,
+  "snapshot_export_equals_saved_record": true,
+  "phone_390_document_width": 390,
+  "next_reset_play_pause": true,
+  "both_svg_label_targets_exist": true,
+  "manual_gaps": [
+    "spoken screen reader",
+    "exhaustive contrast",
+    "OS reduced motion",
+    "performance scoring",
+    "real 404 recovery not yet checked"
+  ]
+}

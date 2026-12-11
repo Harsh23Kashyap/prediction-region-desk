@@ -1,0 +1,8 @@
+{
+  "state": "pass",
+  "snapshots_checked": 67200,
+  "geometry_module": "website/regions.mjs",
+  "all_exact_level_sets_and_descending_unions_match_private_oracle_bound_records": true,
+  "all_saved_coverage_and_lengths_match_centered_geometry": true,
+  "isolated_endpoint_disjoint_invalid_bounds_and_probability_fixtures": true
+}
