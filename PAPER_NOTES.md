@@ -1,0 +1,11 @@
+# Rose Yu — change-point conformal forecasting
+
+Sun and Yu, *Conformal Prediction for Time-series Forecasting with Change Points*, NeurIPS2025, arXiv2509.02844v4. All23pages/1190layoutlines read, including proofs, references, additional experiments and figure captions. Figure plots were not digitized. Officialfaculty research page and paperlink rechecked12December2026.
+
+CPTC keeps state-specific calibration scores and adaptive miscoverage targets, then aggregates state intervals. PaperEquation10 is a weighted level set. Equation11 approximates it with the union of the most probable states reaching target mass. The modular framework explicitly permits discrete contextual states, not only SDS output. AppendixA includes stable-state-distribution and within-state optimal-target assumptions; do not repeat an unconditional finite-horizon validity claim for this independent replay. No theorem proof or original RED-SDS training has been reproduced.
+
+Official source Rose-STL-Lab/CPTC pinnedf6925bf42ba38d239bb2f207594b27c4b8ba4b5b. FullREADME, fullalgos/cptc.py, fullalgos/aci.py, requirements and relevantloader/CPTC-runner/metrichelper sections read. A first fullrun_all_baselines.py read was truncated; fullfile reading is NOT claimed. No all-baseline run attempted. The runner imports algos.pid_eci, absent from this pinnedtree; this is a source-intake observation, not a failed fullbenchmark run.
+
+The CPTC function sorts state intervals by ascending probability, then accumulates to1-alpha. Its get_width function returns the first selected radius for univariate output. The runner's metric helper doubles these values. Thus the relevant comparison is that first-component diameter versus actual union length, not radius versus diameter. These are observations about pinned code, not a conclusion that every reported paper result is wrong.
+
+The repository supplies six precomputedforecast archives, including electricity and traffic. Shapes/hashes are inventoried without executing methods. Rawforecasts/targets remainprivate. READMEclaimsMIT but no LICENSEfile is tracked; do notvendor code or rawarchives. An AST harness may execute the unchanged function body from separatelyacquiredsource while omitting unused heavyimports; record this deviation explicitly. Dependencyversion differences must remain visible. No experiment or geometry result exists yet.

@@ -1,0 +1,395 @@
+{
+  "repository": "https://github.com/Rose-STL-Lab/CPTC",
+  "pin": "f6925bf42ba38d239bb2f207594b27c4b8ba4b5b",
+  "function_file": "algos/cptc.py",
+  "function_file_sha256": "60f1c54b1bfa6899bb4a11657c14f034bd93c175b442351ccde3debfdd42aa0d",
+  "archives": [
+    {
+      "file": "3_mode_system.npz",
+      "bytes": 6801764,
+      "sha256": "62aa32443a7562ae06ae5bc47e6788e0ed61fcd5111491f33809505217874dc7",
+      "arrays": {
+        "ground_truth": {
+          "shape": [
+            500,
+            200,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            500,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            500,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            500,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            500,
+            200,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            500,
+            200,
+            3,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "gt_z_probs": {
+          "shape": [
+            500,
+            200
+          ],
+          "dtype": "int32"
+        }
+      }
+    },
+    {
+      "file": "bee.npz",
+      "bytes": 646884,
+      "sha256": "d8366d361594be70b47fc7d84bde0bb810261d9b140b337df3c20812827b4e8d",
+      "arrays": {
+        "ground_truth": {
+          "shape": [
+            48,
+            60,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            48,
+            60,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            48,
+            60,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            48,
+            60,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            48,
+            60,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            48,
+            60,
+            3,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "gt_z_probs": {
+          "shape": [
+            48,
+            60
+          ],
+          "dtype": "int32"
+        }
+      }
+    },
+    {
+      "file": "bouncing_ball_dyn.npz",
+      "bytes": 11201764,
+      "sha256": "e82bf8ce141546ab4699c3271a6111003175b1958181fe442a68081e373a84b3",
+      "arrays": {
+        "ground_truth": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            1000,
+            200,
+            2
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            1000,
+            200,
+            2,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "gt_z_probs": {
+          "shape": [
+            1000,
+            200
+          ],
+          "dtype": "int32"
+        }
+      }
+    },
+    {
+      "file": "bouncing_ball_obs.npz",
+      "bytes": 11201764,
+      "sha256": "7d47b95b3015bf31261d4dd263f73a7d0e5dc3a92abb9705789fe914653296a1",
+      "arrays": {
+        "ground_truth": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            1000,
+            200,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            1000,
+            200,
+            2
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            1000,
+            200,
+            2,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "gt_z_probs": {
+          "shape": [
+            1000,
+            200
+          ],
+          "dtype": "int32"
+        }
+      }
+    },
+    {
+      "file": "electricity.npz",
+      "bytes": 4648416,
+      "sha256": "f0d10e14ec840df2f19f97a1b6f41310a2547bd4c7bb2b0679b59c6a96dc64c9",
+      "arrays": {
+        "input_data": {
+          "shape": [
+            200,
+            336,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "ground_truth": {
+          "shape": [
+            200,
+            300,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "prev_preds": {
+          "shape": [
+            200,
+            336
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            200,
+            300,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            200,
+            300,
+            3
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "traffic.npz",
+      "bytes": 5368416,
+      "sha256": "79c6cc8046777350613e2b691bcdfd67083e93fa9bad0bdc0df415e0155e39ec",
+      "arrays": {
+        "input_data": {
+          "shape": [
+            200,
+            336,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "ground_truth": {
+          "shape": [
+            200,
+            300,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "all_mean": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "all_lb": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "all_ub": {
+          "shape": [
+            200,
+            300
+          ],
+          "dtype": "float64"
+        },
+        "prev_preds": {
+          "shape": [
+            200,
+            336
+          ],
+          "dtype": "float64"
+        },
+        "all_z_probs": {
+          "shape": [
+            200,
+            300,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "z_mean": {
+          "shape": [
+            200,
+            300,
+            4
+          ],
+          "dtype": "float64"
+        }
+      }
+    }
+  ],
+  "license_observation": "READMEclaimsMIT;noLICENSEfiletracked;sourceandrawarchivesnotvendored"
+}
