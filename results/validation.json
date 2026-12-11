@@ -1,0 +1,12 @@
+{
+  "state": "pass",
+  "source_pin": "f6925bf42ba38d239bb2f207594b27c4b8ba4b5b",
+  "replay_uncompressed_sha256": "6b3539373a6cc4a0e8b010e95f1005cef31cfad166213035d7b0de2fa140de64",
+  "runs_checked": 480,
+  "snapshots_checked": 67200,
+  "rational_endpoint_and_open_cell_probes_checked": 621504,
+  "geometry_mismatches": 0,
+  "sweep_file_sha256": "ade0c73948f39cc84880ec99609139d8380281d27ec8509dfd6723d31a67746a",
+  "all_source_histories_quantiles_random_updates_and_geometry_checked": true,
+  "selection_sha256": "51bc42cb294662b25e210526f51a05e346d6e4a45b6b1c19d177069cf0368502"
+}

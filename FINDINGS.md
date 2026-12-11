@@ -1,0 +1,11 @@
+# Exact geometry is not a drop-in calibration change
+
+All480unchangedsourcefunctionreplays completed. An independent state-machine reconstruction checks the calibration histories, quantiles and randomupdates; an independent rational interval-cell oracle agrees with the exact endpoint sweep on all67200frozen snapshots and621504endpoint/open-cell probes. No geometry mismatch was found in this finite study.
+
+This is a retrospective geometry audit under the SAME source calibration history, not three separately recalibrated online algorithms. Changing only the output-set geometry can sharply lower empirical coverage. In the32hash-selectedelectricityrows×3seeds, the released ascending union covers91.42%, the descending union74.78%, and the exact weighted-levelset35.09%. In traffic the corresponding figures are92.46%,73.25%,19.60%. These figures do not establish general forecast quality or refute every paper result; they show that these counterfactual sets cannot be treated as drop-in replacements under this frozen history.
+
+The source width helper's first selected component diameter also differs materially from actual merged union length:14463/19200electricitysnapshots and14246/19200traffic snapshots. Electricity mean firstcomponentdiameter106.635 versus actualunionlength267.890; traffic0.1367 versus0.3061. Units are the releasedforecastscale, not independently verified physical units. A firstcomponent diameter is not the same measurement as a multi-component union length.
+
+The exactlevelset is empty on3164electricity and4481traffic snapshots. An app should surface an empty set and its assumptions, not silently turn it into a confident forecast. The useful extension is an exact1Dregioncompiler and an audit desk that exposes geometry, set measure, missing mass and observedcoverage together. No new online validity guarantee, modeltraining, SOTAcomparison, or stronger prediction claim is made.
+
+The source README claims MIT but no license file is tracked. No sourcecode or rawforecast archive is vendored. All plots/exports use derived centeredgeometry. The paper's multivariate bee case is excluded from this one-dimensional audit. Original paper/sources and all limitations remain attributed.

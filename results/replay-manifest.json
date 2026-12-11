@@ -1,0 +1,7 @@
+{
+  "format": "gzip of unchanged first JSONL bytes",
+  "uncompressed_sha256": "6b3539373a6cc4a0e8b010e95f1005cef31cfad166213035d7b0de2fa140de64",
+  "archive_sha256": "40be9b0db60347716a3836337176edda8df926cecef03d3b44813bdd3d4f9a16",
+  "uncompressed_bytes": 57289398,
+  "archive_bytes": 9828358
+}

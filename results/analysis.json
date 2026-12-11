@@ -1,0 +1,195 @@
+{
+  "scope": "Retrospective geometry on the SAME frozen source calibration histories; no online-policy validity claim",
+  "replay_uncompressed_sha256": "6b3539373a6cc4a0e8b010e95f1005cef31cfad166213035d7b0de2fa140de64",
+  "sweep_file_sha256": "ade0c73948f39cc84880ec99609139d8380281d27ec8509dfd6723d31a67746a",
+  "geometry_mismatches": 0,
+  "endpoint_and_cell_probes": 621504,
+  "snapshots": 67200,
+  "datasets": [
+    {
+      "dataset": "3_mode_system",
+      "source_rows": 32,
+      "seeds": 3,
+      "snapshots": 9600,
+      "policies": [
+        {
+          "geometry": "ascending",
+          "snapshots": 9600,
+          "covered": 9113,
+          "coverage": 0.9492708333333333,
+          "empty": 0,
+          "multiple_components": 2657,
+          "mean_length": 9.117439030680256
+        },
+        {
+          "geometry": "descending",
+          "snapshots": 9600,
+          "covered": 8941,
+          "coverage": 0.9313541666666667,
+          "empty": 0,
+          "multiple_components": 2225,
+          "mean_length": 8.154979790413595
+        },
+        {
+          "geometry": "level_set",
+          "snapshots": 9600,
+          "covered": 3078,
+          "coverage": 0.320625,
+          "empty": 4164,
+          "multiple_components": 26,
+          "mean_length": 1.5528357714144765
+        }
+      ],
+      "mean_source_first_component_diameter": 5.154080854263973,
+      "material_union_vs_first_component_differences": 8346
+    },
+    {
+      "dataset": "bouncing_ball_dyn",
+      "source_rows": 32,
+      "seeds": 3,
+      "snapshots": 9600,
+      "policies": [
+        {
+          "geometry": "ascending",
+          "snapshots": 9600,
+          "covered": 8679,
+          "coverage": 0.9040625,
+          "empty": 0,
+          "multiple_components": 1112,
+          "mean_length": 4.316942660228194
+        },
+        {
+          "geometry": "descending",
+          "snapshots": 9600,
+          "covered": 8276,
+          "coverage": 0.8620833333333333,
+          "empty": 0,
+          "multiple_components": 74,
+          "mean_length": 3.7629236434789974
+        },
+        {
+          "geometry": "level_set",
+          "snapshots": 9600,
+          "covered": 7549,
+          "coverage": 0.7863541666666667,
+          "empty": 74,
+          "multiple_components": 0,
+          "mean_length": 3.257855192337816
+        }
+      ],
+      "mean_source_first_component_diameter": 3.355226820470887,
+      "material_union_vs_first_component_differences": 4335
+    },
+    {
+      "dataset": "bouncing_ball_obs",
+      "source_rows": 32,
+      "seeds": 3,
+      "snapshots": 9600,
+      "policies": [
+        {
+          "geometry": "ascending",
+          "snapshots": 9600,
+          "covered": 8648,
+          "coverage": 0.9008333333333334,
+          "empty": 0,
+          "multiple_components": 110,
+          "mean_length": 10.031682614423016
+        },
+        {
+          "geometry": "descending",
+          "snapshots": 9600,
+          "covered": 8426,
+          "coverage": 0.8777083333333333,
+          "empty": 0,
+          "multiple_components": 14,
+          "mean_length": 9.381224139107102
+        },
+        {
+          "geometry": "level_set",
+          "snapshots": 9600,
+          "covered": 6657,
+          "coverage": 0.6934375,
+          "empty": 14,
+          "multiple_components": 0,
+          "mean_length": 7.247210978116345
+        }
+      ],
+      "mean_source_first_component_diameter": 6.923227693522756,
+      "material_union_vs_first_component_differences": 3665
+    },
+    {
+      "dataset": "electricity",
+      "source_rows": 32,
+      "seeds": 3,
+      "snapshots": 19200,
+      "policies": [
+        {
+          "geometry": "ascending",
+          "snapshots": 19200,
+          "covered": 17553,
+          "coverage": 0.91421875,
+          "empty": 0,
+          "multiple_components": 3365,
+          "mean_length": 267.889938916511
+        },
+        {
+          "geometry": "descending",
+          "snapshots": 19200,
+          "covered": 14358,
+          "coverage": 0.7478125,
+          "empty": 0,
+          "multiple_components": 2266,
+          "mean_length": 216.34244678801463
+        },
+        {
+          "geometry": "level_set",
+          "snapshots": 19200,
+          "covered": 6738,
+          "coverage": 0.3509375,
+          "empty": 3164,
+          "multiple_components": 208,
+          "mean_length": 81.39999545615655
+        }
+      ],
+      "mean_source_first_component_diameter": 106.63479076192584,
+      "material_union_vs_first_component_differences": 14463
+    },
+    {
+      "dataset": "traffic",
+      "source_rows": 32,
+      "seeds": 3,
+      "snapshots": 19200,
+      "policies": [
+        {
+          "geometry": "ascending",
+          "snapshots": 19200,
+          "covered": 17752,
+          "coverage": 0.9245833333333333,
+          "empty": 0,
+          "multiple_components": 1052,
+          "mean_length": 0.3060633268452347
+        },
+        {
+          "geometry": "descending",
+          "snapshots": 19200,
+          "covered": 14064,
+          "coverage": 0.7325,
+          "empty": 0,
+          "multiple_components": 2140,
+          "mean_length": 0.21417816021421895
+        },
+        {
+          "geometry": "level_set",
+          "snapshots": 19200,
+          "covered": 3763,
+          "coverage": 0.19598958333333333,
+          "empty": 4481,
+          "multiple_components": 248,
+          "mean_length": 0.042801024756332955
+        }
+      ],
+      "mean_source_first_component_diameter": 0.13665306322517276,
+      "material_union_vs_first_component_differences": 14246
+    }
+  ]
+}
